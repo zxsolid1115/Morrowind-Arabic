@@ -6,12 +6,14 @@
 
 تعريب كامل للعبة مع Tribunal و Bloodmoon: الحوارات، القوائم، الأغراض، المذكرة، وأكثر من 550 كتاب وورقة. ومعه مود يخليك تتنقل بين العربي والإنجليزي وأنت تلعب.
 
-**النسخة:** 3.5
+**النسخة:** 3.6
 
 > **مهم:** لازم يكون عندك **[OpenMW](https://openmw.org)** نسخة 0.51، وهو مجاني. التعريب ما يشتغل على اللعبة بدونه.
 
 ## التحميل
-**[اضغط هنا وحمّل التعريب v3.5](https://github.com/zxsolid1115/Morrowind-Arabic/raw/main/Morrowind-Arabic-OpenMW-v3.5.zip)**
+**[اضغط هنا وحمّل التعريب v3.6](https://github.com/zxsolid1115/Morrowind-Arabic/raw/main/Morrowind-Arabic-OpenMW-v3.6.zip)**
+
+**الجديد في 3.6:** سطور الحوار العربية تبقى مرتبة لو كبّرت الواجهة، ولوحة L تتبع كل رد في الحوار. إذا مركّب نسخة قديمة باللانشر، حمّل الجديدة وشغّل لانشرها واضغط «تثبيت / إصلاح التعريب».
 
 ## التنقل بين العربي والإنجليزي
 | الزر | وش يسوي |
@@ -112,7 +114,7 @@ dialogue x = 0.065
 
 </div>
 
-8. شغّل اللعبة وابدأ لعبة جديدة. إذا سطور الحوار انقسمت بشكل غلط، وسّع نافذة الحوار بالماوس.
+8. شغّل اللعبة وابدأ لعبة جديدة. إذا كبّرت الواجهة كثير وانقسمت سطور الحوار، وسّع نافذة الحوار بالماوس.
 
 ## ملاحظات
 - لا ترجّع اللغة في لانشر OpenMW إلى English، بتخرب الحروف العربية.
@@ -135,4 +137,4 @@ dialogue x = 0.065
 
 ---
 
-**Morrowind – Arabic translation for OpenMW (v3.5).** Unofficial fan translation of Morrowind, Tribunal and Bloodmoon. **Requires OpenMW 0.51** and the original English game (Steam or GOG). Press **U** in game to switch dialogue between Arabic and English, and **L** to show the original English of dialogue, items, books and the journal. You are welcome to share and modify it: just credit me and mention that your version is based on my translation. Selling it, or adding viruses or other harmful files to it, is not allowed. Made entirely with AI, through Claude. Claude reviewed and corrected the dialogue, translated the books, menus and names, and built the language switch mod, the Arabic font, the engine integration and the launcher.
+**Morrowind – Arabic translation for OpenMW (v3.6).** Unofficial fan translation of Morrowind, Tribunal and Bloodmoon. **Requires OpenMW 0.51** and the original English game (Steam or GOG). Press **U** in game to switch dialogue between Arabic and English, and **L** to show the original English of dialogue, items, books and the journal. You are welcome to share and modify it: just credit me and mention that your version is based on my translation. Selling it, or adding viruses or other harmful files to it, is not allowed. Made entirely with AI, through Claude. Claude reviewed and corrected the dialogue, translated the books, menus and names, and built the language switch mod, the Arabic font, the engine integration and the launcher.

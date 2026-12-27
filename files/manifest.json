@@ -1,6 +1,6 @@
 {
  "package": "Morrowind Arabic (OpenMW 0.51)",
- "version": "3.5",
+ "version": "3.6",
  "files": [
   {
    "path": "Fonts/ArabicMW.omwfont",
@@ -29,8 +29,8 @@
   },
   {
    "path": "Morrowind_Arabic.esp",
-   "size": 29926473,
-   "sha256": "27147FFCF50AA8C5124F182EAE85FB872FFE0E99E08E48E83018E1561D265739"
+   "size": 28672574,
+   "sha256": "11DEEDC0E2A8B2A93CE242FD92F2699CACBEEA57068535AFA00F10EDA2DFA95B"
   },
   {
    "path": "Morrowind_Arabic_UI.esp",

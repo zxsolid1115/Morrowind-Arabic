@@ -6,7 +6,7 @@
 param([string]$Action = '', [switch]$NoGui)
 
 $ErrorActionPreference = 'Stop'
-$Version = '3.5'
+$Version = '3.6'
 $Title = 'تعريب موروويند'
 $utf8 = New-Object System.Text.UTF8Encoding($false)
 $inv = [Globalization.CultureInfo]::InvariantCulture
@@ -256,11 +256,11 @@ function ApplyConfigs {
     IniSet $set 'GUI' 'font size' '18'
     IniSet $set 'GUI' 'subtitles' 'true'
     IniSet $set 'General' 'preferred locales' 'ar,en'
-    # نافذة الحوار لازم تكون عريضة كفاية للأسطر العربية (تقريبا 1650 وحدة)
+    # نافذة الحوار لازم تكون عريضة كفاية للأسطر العربية (تقريبا 1250 وحدة)
     $resX = Num (IniGet $set 'Video' 'resolution x') 0
     if ($resX -le 0) { if ($Gui) { $resX = [System.Windows.Forms.Screen]::PrimaryScreen.Bounds.Width } else { $resX = 1920 } }
     $scale = Num (IniGet $set 'GUI' 'scaling factor') 1.0
-    $need = 1650.0
+    $need = 1250.0
     $w = Num (IniGet $set 'Windows' 'dialogue w') 0.7
     if (($resX / $scale) * $w -lt $need) {
         if (($resX / $scale) * 0.95 -ge $need) { $w = $need / ($resX / $scale) }

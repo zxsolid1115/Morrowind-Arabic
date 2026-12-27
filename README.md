@@ -2,7 +2,7 @@
 
 # تعريب Morrowind على OpenMW
 
-هذا تعريبي أنا، وهو تعريب بالذكاء الاصطناعي (AI) بالكامل، وشغل Claude فيه: ترجم الكتب والقوائم والأسماء، ودقق الحوارات، وسوى المود والخط واللانشر.
+هذا تعريب لعبة Morrowind، وهو تعريب بالذكاء الاصطناعي (AI) بالكامل، وعن طريق Claude.
 
 تعريب كامل للعبة مع Tribunal و Bloodmoon: الحوارات، القوائم، الأغراض، المذكرة، وأكثر من 550 كتاب وورقة. ومعه مود يخليك تتنقل بين العربي والإنجليزي وأنت تلعب.
 
@@ -121,4 +121,4 @@ dialogue x = 0.065
 
 ---
 
-**Morrowind – Arabic translation for OpenMW (v3.5).** Unofficial fan translation of Morrowind, Tribunal and Bloodmoon. **Requires OpenMW 0.51** and the original English game (Steam or GOG). Press **U** in game to switch dialogue between Arabic and English, and **L** to show the original English of dialogue, items, books and the journal. You are welcome to share and modify it: just credit me and mention that your version is based on my translation. Selling it, or adding viruses or other harmful files to it, is not allowed. My own project, translated entirely with AI. Claude reviewed and corrected the dialogue, translated the books, menus and names, and built the language switch mod, the Arabic font, the engine integration and the launcher.
+**Morrowind – Arabic translation for OpenMW (v3.5).** Unofficial fan translation of Morrowind, Tribunal and Bloodmoon. **Requires OpenMW 0.51** and the original English game (Steam or GOG). Press **U** in game to switch dialogue between Arabic and English, and **L** to show the original English of dialogue, items, books and the journal. You are welcome to share and modify it: just credit me and mention that your version is based on my translation. Selling it, or adding viruses or other harmful files to it, is not allowed. Made entirely with AI, through Claude. Claude reviewed and corrected the dialogue, translated the books, menus and names, and built the language switch mod, the Arabic font, the engine integration and the launcher.

@@ -1,0 +1,121 @@
+{
+ "package": "Morrowind Arabic (OpenMW 0.51)",
+ "version": "3.5",
+ "files": [
+  {
+   "path": "Fonts/ArabicMW.omwfont",
+   "size": 4784,
+   "sha256": "21D407F919573293C0ABF3752872197B2BB44CF8DE6EA4F6F1A6277CEFD0FF29"
+  },
+  {
+   "path": "Fonts/ArabicMW.ttf",
+   "size": 63156,
+   "sha256": "57185FD6032863B2D4684BC3EEC0299807622FF130C7EA075874FDB5CC793F7E"
+  },
+  {
+   "path": "Fonts/LICENSE-Font.txt",
+   "size": 4847,
+   "sha256": "37AA93C02DCB0D617BF211C7DC5BB884FFB95677C893FD518EA99A7F27428347"
+  },
+  {
+   "path": "LangSwap.omwscripts",
+   "size": 104,
+   "sha256": "A43C9EC522B9E12AF9EAC59BF7A7D4142E2B90F7E166A1927554EC89261EB133"
+  },
+  {
+   "path": "Morrowind.cel",
+   "size": 69094,
+   "sha256": "A9E484B475A26BB9BEFCA4CD604489416BC51804B452010C5CD1C2A225365CD0"
+  },
+  {
+   "path": "Morrowind_Arabic.esp",
+   "size": 29926473,
+   "sha256": "27147FFCF50AA8C5124F182EAE85FB872FFE0E99E08E48E83018E1561D265739"
+  },
+  {
+   "path": "Morrowind_Arabic_UI.esp",
+   "size": 5595380,
+   "sha256": "9F9FDF7E9233A28B5056CBC43A5B21FDD0CBF5A9D38AB6E9D98C885ECF2C770B"
+  },
+  {
+   "path": "l10n/ArabicText/ar.yaml",
+   "size": 72979,
+   "sha256": "9CA57FB9E8CB7953BC892CFD1554B441597077BB9F238A99E69F64494519303F"
+  },
+  {
+   "path": "l10n/ArabicText/en.yaml",
+   "size": 72979,
+   "sha256": "9CA57FB9E8CB7953BC892CFD1554B441597077BB9F238A99E69F64494519303F"
+  },
+  {
+   "path": "l10n/Calendar/ar.yaml",
+   "size": 888,
+   "sha256": "94D87EE02300250A333A2D392602838E14E52F2BEBC6214D9ED03C328DF0656E"
+  },
+  {
+   "path": "l10n/Interface/ar.yaml",
+   "size": 1345,
+   "sha256": "0E99B70B049AC726E1159E434E09B0A519B9317F897234FC29ACCD1C0191B4B6"
+  },
+  {
+   "path": "l10n/OMWCamera/ar.yaml",
+   "size": 4091,
+   "sha256": "FD2C6ABC23F2BF4108640ED60FE61E05C352C79CD06B400929BD43D6F7405706"
+  },
+  {
+   "path": "l10n/OMWCombat/ar.yaml",
+   "size": 1053,
+   "sha256": "2DD390CC2FD1D6D78B869C64BF9D416F141B29BAA3AE296615A7EFF7F6B9F08F"
+  },
+  {
+   "path": "l10n/OMWControls/ar.yaml",
+   "size": 7434,
+   "sha256": "6185C22F51B23F4BF940914F3429B2825B5148879960CB4E6EA88BCEB7225458"
+  },
+  {
+   "path": "l10n/OMWEngine/ar.yaml",
+   "size": 14038,
+   "sha256": "5C31ABA1DA1E068A220A2E3D6DB5BD1738AFC0B41809C99FEE48DF24AB5543CD"
+  },
+  {
+   "path": "l10n/OMWMusic/ar.yaml",
+   "size": 361,
+   "sha256": "DDAB9B9BBAABD0DC53D35B57A599E948010102425F38DB0D1DCD371EBD5AF77F"
+  },
+  {
+   "path": "l10n/OMWShaders/ar.yaml",
+   "size": 2673,
+   "sha256": "2D08CA5444D127CF6D0278B24977EE4A2981B1522CB856C5130C8D8B959E1413"
+  },
+  {
+   "path": "scripts/LangSwap/books.txt",
+   "size": 1812084,
+   "sha256": "DC0071D3FA6F80C51652FBDA1A0038D57F4B4951148E64CA7C61916273EFE652"
+  },
+  {
+   "path": "scripts/LangSwap/global.lua",
+   "size": 1554,
+   "sha256": "14C4DE8FF761468CCB5176556CE0937C416234B2AAEEFD809CB55083C3F49CFB"
+  },
+  {
+   "path": "scripts/LangSwap/ix.txt",
+   "size": 329271,
+   "sha256": "8B01B7AAD53D9CF63BD7342185543338A1977837DB900A04F6303BA135930363"
+  },
+  {
+   "path": "scripts/LangSwap/ls.txt",
+   "size": 5065523,
+   "sha256": "506D9BBF4B70156F0FB6E315373A21465244EE1867A69CCE00E33DEE663E898F"
+  },
+  {
+   "path": "scripts/LangSwap/menu.lua",
+   "size": 1053,
+   "sha256": "B6633CAA239483D8544623796BFF2335550FBA9158E013E929A9AE2286E7D890"
+  },
+  {
+   "path": "scripts/LangSwap/player.lua",
+   "size": 25899,
+   "sha256": "4C01A1A586ABB7A16D7061C55F74273810BE25CD89640B5D06B5AEA3564BAABD"
+  }
+ ]
+}

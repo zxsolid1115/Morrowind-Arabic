@@ -1,0 +1,53 @@
+Camera: OpenMW АйЃ‚ањ
+settingsPageDescription: .OpenMW АйЃ‚ањ ВАЗАзЌў
+thirdPersonSettings: гЂа±ЂА нЄ«ЂА пёШ
+viewOverShoulder: с€™ЂА ТшЏ ц‚ ОйЋЂА
+viewOverShoulderDescription: ".гЂа±ЂА нЄ«ЂА ОйЌ ј†Љ щЏ х™›€ѓ\n.аЃЎЄ‚ бѓш©€ЂА й§Ѕ‚ Цш™ѓШ ьэЃ©Є«ЂА Л„Й ы‰Ќ ОйЋЂА књй†€ѓ :Я  \n.а†іАЗ Айђаѕ бѓш©€ЂА й§Ѕ‚ Цш™ѓШ ьэЃ©Є«ЂА с€њ с‰Ґ АйЃ‚а™ЂА пёш†€‹ Чз†Ї щЏ ЕяљЂА Цш™ѓ а‚з‡Ќ :хЋЉ  \n"
+shoulderOffsetX: с€™ЂА ОйЋЂ эЃ•Џ¦А эћАК·А
+shoulderOffsetXDescription: '.э‘Ђа– э†Ѓџ ХзЄ€–А йљѓ¦А с€™‰Ђ .с€™ЂА ТшЏ ц‚ ОйЋ‰Ђ эЃ•Џ¦А эћАК·А
+
+  '
+shoulderOffsetY: с€™ЂА ОйЋЂ эѓЗш†ЋЂА эћАК·А
+shoulderOffsetYDescription: '.с€™ЂА ТшЏ ц‚ ОйЋ‰Ђ эѓЗш†ЋЂА эћАК·А
+
+  '
+autoSwitchShoulder: аЃіа•‰‹ с€™ЂА фѓз‘‹
+autoSwitchShoulderDescription: '.тіАшЋЂА цЌ зЋЊ¦А с€™ЂА ыЂў аЃіа•‰‹ ф•€‡‹ АйЃ‚а™ЂА ЗАзЌ·А Аиђ фЋ¤ѓ ьбЌяЂА эЃ©Є§ ц‚ а‘ѓйџ АйЃ‚а™ЂА пЏз‹ зџ тіАшЌ ЗшЈШ з‡Ќ
+
+  '
+zoomOutWhenMoveCoef: эњй›ЂА з‡Ќ ЗаЋ€ЊЯА ф‚аЋ‚
+zoomOutWhenMoveCoefDescription: '.(20.0 :щёАй€ЏЯА) фЃЁЋ€‰Ђ йЎІ ы‰Ќ чЁ‘ёА .яЋЎ‚ "с€™ЂА ТшЏ ц‚ ОйЋЂА" Цањ АИў ј•Џ ф†Ћѓ .эЃ©Є«ЂА эњйћ Юа‡µ„ (э‘Ђа– э†Ѓџ) аќ‡‚ аќЊй•ѓ Ш„ (э‘Јш‚ э†Ѓџ) бЌяЂА эЃ©Є§ цЌ АйЃ‚а™ЂА зЋ‘ѓ
+
+  '
+previewIfStandStill: СшџшЂА з‡Ќ э‡ѓаЋ†ЂА
+previewIfStandStillDescription: '.Чз†Ї щЏ аќћя–Ш аќЉш™– Юа‡µ„ АйЃ‚а™ЂА Ча¤‹А ш›Љ ВаЎ€ЂЯА ц‚ бЌяЂА эЃ©Є§ п‡†ѓ
+
+  '
+deferredPreviewRotation: э‡ѓаЋ†ЂА зЋЊ фЈЅ†ЂА ЦАЙШзЂА
+deferredPreviewRotationDescription: '.ОАйЋ€–ЯА пёШ Ш„ э‡ѓаЋ†ЂА пёШ ц‚ ДШйЄЂА зЋЊ й¶‡ЂА Ча¤‹А ш›Љ э–яљЊ йѓз€љ‹ эЃ©Є«ЂА ЦїЏ фЋЏ АИў
+
+  .эЃ©Є«ЂА ц‚ ЯзЊ ЙШз‹ щ€ЂА щђ АйЃ‚а™ЂА ЦїЏ фЁЌ АИўШ
+
+  '
+ignoreNC: '''No Collision'' э‚яЌ фђа¤‹'
+ignoreNCDescription: '.NIF ДИш†Љ щЏ э‰ЋЎ‚ (ХЗа©‹ яЊ) NC э‚яЌ ф†›‹ щ€ЂА ХаљЈ¦А ТАй€ҐА ц‚ АйЃ‚а™ЂА п‡†ѓ
+
+  '
+move360: 360 эњй›ЂА
+move360Description: '.с‰ЄЂА ыЂў оњйЂА Юа‡µ„ АйЃ‚а™ЂА ш›Љ бЌяЂА эЃ©Є§ й¶‡€– ья±‚ .Чз†Ї щЏ бЌяЂА эЃ©Є§ Ея– ЗшЈШ Юа‡µ„ АйЃ‚а™ЂА Ча¤‹А цЌ я•€љ‚ эњй›ЂА Ча¤‹А фЋ¤ѓ
+
+  '
+move360TurnSpeed: 360 эњй›ЂА щЏ ВаЎ€ЂЯА эЌй–
+move360TurnSpeedDescription: .(5.0 :щёАй€ЏЯА) ВаЎ€ЂЯА эЌй– сЌа®‚
+slowViewChange: э–яљЊ ОйЋЂА фѓз‘‹
+slowViewChangeDescription: .ЩЙшЏ йЃЇ гЂа±ЂА нЄ«ЂА ОйЌ ыЂў ФШ¦А нЄ«ЂА ОйЌ ц‚ Фа•€ЉЯА фЋ¤ѓ
+povAutoSwitch: ФШ¦А нЄ«‰Ђ щіа•‰€ЂА фѓз‘€ЂА
+povAutoSwitchDescription: .Эй§а‘‚ бЌяЂА с‰Ґ тіаЌ зЈШ АИў ФШ¦А нЄ«ЂА ОйЌ ыЂў аЃіа•‰‹ Фа•€ЉЯА
+headBobbingSettings: ФШ¦А нЄ«ЂА ОйЌ щЏ Л„йЂА КАк€ђА
+headBobbing_enabled: фЋЎ‚
+headBobbing_step: щ–а–¦А ЭшЁЄЂА Фш°
+headBobbing_stepDescription: .(90.0 :щёАй€ЏЯА) ЭшЁҐ фњ Фш°
+headBobbing_height: ЭшЁЄЂА ПаЎ‹ЙА
+headBobbing_heightDescription: .(3.0 :щёАй€ЏЯА) Л„йЂА КАк€ђА эЋ–
+headBobbing_roll: ЦяЃ‚ эѓШАК ы©џ„
+headBobbing_rollDescription: .(0.2 :щёАй€ЏЯА) ВаЈЙзЂаЊ ЦяЃ‚ эѓШАК ы©џ„

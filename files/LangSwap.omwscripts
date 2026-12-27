@@ -1,0 +1,3 @@
+PLAYER: scripts/LangSwap/player.lua
+GLOBAL: scripts/LangSwap/global.lua
+MENU: scripts/LangSwap/menu.lua

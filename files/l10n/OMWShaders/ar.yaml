@@ -1,0 +1,50 @@
+Abovewater: Юа†ЂА ТшЏ
+ActiveShaders: эЁ«‡ЂА Вя‰¶†ЂА
+Author: сЂЅ†ЂА
+Description: сІшЂА
+InactiveShaders: эЁ«‡ЂА йЃЇ Вя‰¶†ЂА
+InExteriors: эЃЈЙаЄЂА цња‚¦А
+InInteriors: эЃ‰ҐАзЂА цња‚¦А
+KeyboardControls: ':еЃ‹аЎ†ЂА эћш‰Њ х™›€ЂА
+
+
+  ф‰¶†ЂА фЃЋЎ‹ < ц†ѓ¦А хќљЂА+Shift
+
+  ф‰¶†ЂА фЃЁЋ‹ < йљѓ¦А хќљЂА+Shift
+
+  ы‰ЌЬЂ ф‰¶†ЂА ф•Љ < Щш‰ЋЂА хќљЂА+Shift
+
+  фЎ–ЬЂ ф‰¶†ЂА ф•Љ < щ‰ЎљЂА хќљЂА+Shift
+
+  '
+PostProcessHUD: э•ћяЂА э¤ЂаЋ†ЂА эќЈАШ
+ResetShader: эЃёАй€ЏЯА ч€Ђаћ ыЂў ф‰¶†ЂА ЭЗаЌў
+ShaderLocked: фЎ•‚
+ShaderLockedDescription: щЈЙаҐ Lua вЊй™– чЃЏ х™›€ѓ ьч‰•Љ Ш„ ч‰ѓз‘‹ ц™†ѓ Я
+ShaderResetUniform: r
+Underwater: Юа†ЂА в›‹
+Version: ЙАзІ·А
+AdjustmentsDescription: .ЦАшЂ¦А ВяѓзЋ‹
+BloomDescription: .(а‘ѓй•‹) щЁҐ Юшё Юа®Џ щЏ ч‹аЊаљћ Щй¤ѓ дђш‹ ф‰¶‚
+DebugDescription: .еЃ›©€ЂА ф‰¶‚
+DebugHeaderDepth: т†ЋЂА ЦкЄ‚
+DebugHeaderNormals: эѓЗш†ЋЂА Ваќ¤€†ЂА
+DisplayDepthFactorName: т†ЋЂА ЦшЂ ф‚аЋ‚
+DisplayDepthFactorDescription: .пЁ–„ ЭЙшІ ыЂў ЩЗЅ‹ эЃЂаЋЂА хЃ•ЂА .д‹а‡ЂА чЉшЂШ фљ™‘ЂА т†Ќ э†Ѓџ цЃЊ эџяЋЂА Зз›ѓ
+DisplayDepthName: т†ЋЂА ЦкЄ‚ Йаќѕў
+DisplayNormalsName: ЙШй†‰Ђ эѓЗш†ЋЂА Ваќ¤€†ЂА Йаќѕў
+NormalsInWorldSpace: хЂаЋЂА Юа®Џ щЏ эѓЗш†ЋЂА Ваќ¤€†ЂА ОйЌ
+ContrastLevelDescription: .цѓа‘€ЂА Ыш€љ‚
+ContrastLevelName: цѓа‘€ЂА
+GammaLevelDescription: .а‚аЇ Ыш€љ‚
+GammaLevelName: а‚аЇ
+StrengthLevelName: Эз«ЂА
+StrengthLevelDescription: .йЃµ¬€ЂА Эз§
+RadiusLevelName: йЁ•ЂА с©Љ
+RadiusLevelDescription: .йЃµ¬€ЂА йЁџ с©Љ
+SkyFactorLevelName: Юа†љЂА ф‚аЋ‚
+SkyFactorLevelDescription: .Юа†љЂА ц‚ Эй§а‘‚ ХЗа•ЂА Юш®‰Ђ Бй®ЂА ф‚аЋ‚
+BloomClampLevelName: зЃЃ•€ЂА Ыш€љ‚
+BloomClampLevelDescription: .зќ«†ЂА щЏ дђш€ЂА Дк‚ з‡Ќ э†Ѓ•ЂА Чиђ ц‚ пЁ–¦А дђш€ЂА Вяљ™Њ зЃЃ•‹
+BloomThresholdLevelName: э‘€ЋЂА
+BloomThresholdLevelDescription: .Юа†љЂА щЏ йµЅѓ Я .эЃЊа‘®ЂА Баљћ з‡Ќ э†Ѓ•ЂА Чиђ цЌ аќЌшЁ– ф•ѓ щ€ЂА Вяљ™‘ЂА фђа¤‹

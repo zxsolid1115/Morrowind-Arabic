@@ -1,0 +1,107 @@
+ControlsPage: OpenMW х™›‹
+ControlsPageDescription: .бЌяЂА х™›€Њ э•‰Ћ€‚ эЃЏаёў ВАЗАзЌў
+MovementSettings: эњй›ЂА
+alwaysRun: а†іАЗ оњйЂА
+alwaysRunDescription: '.аЃёАй€ЏА щ«†€љЏ ЯўШ ьаЃёАй€ЏА эЃ©Є«ЂА оњй€љЏ яЋЎ‚ ЗАзЌ·А Аиђ Цањ АИў
+
+  ."яЎ•‚" ХАЗ а‚ чљ™Ћѓ Caps Lock Еа€Ў‚Ш ьа€џЅ‚ ЗАзЌ·А Аиђ л™Ћѓ Shift Еа€Ў‚
+
+  '
+toggleSneak: щЎЄ€ЂА фѓз‘‹
+toggleSneakDescription: '.а°шґ®‚ чіа•Њў ыЂў эЈа›ЂА ц‚ ЯзЊ щЎЄ€ЂА эЂаћ Фз‘ѓ (аЃёАй€ЏА Ctrl Б јшЊй†ЂА) щЎЄ€ЂА Еа€Ў‚ ЗАзЌ·А Аиђ фЋ¤ѓ
+
+  .ЙаЃЄЂА Аиђ фЃЋЎ‹ п‚ фќ–„ эЃ©Є«ЂаЊ х™›€ЂА Ц„ щЎЄ€ЂА щЏ яѓш° а€џШ Цш®•ѓ цѓиЂА Цш‘ЌяЂА з¤ѓ зџ
+
+  '
+smoothControllerMovement: х™›€ЂА ЭзћшЊ эљ‰– эњйћ
+smoothControllerMovementDescription: '.Эзћ фџ„ оњйЂА ыЂў щ«†ЂА ц‚ Фа•€ЉЯА фЋ¤ѓ а†‚ ьх™›€ЂА ЭзћШ а©ЋЂ эљ‰љЂА эњй›ЂА фЋЎѓ
+
+  '
+TogglePOV_name: эѓЅйЂА эѓШАК фѓз‘‹
+TogglePOV_description: .э‡ѓаЋ†ЂА пёШ ФшҐзЂ ЯшЁ‚ јґёА .гЂа±ЂАШ ФШ¦А нЄ«ЂА ОйЌ цЃЊ фѓз‘€ЂА
+Zoom3rdPerson_name: ЗаЋЊў/бѓй•‹
+Zoom3rdPerson_description: .гЂа±ЂА нЄ«ЂА ОйЌ щЏ ађзЋ‘ѓ Ш„ АйЃ‚а™ЂА Бй•ѓ
+MoveForward_name: Ха‚ЬЂ Хз•‹
+MoveForward_description: .с‰Є‰Ђ Уй›€ЂА чЃґ‰ѓ Ц„ ц™†ѓ
+MoveBackward_name: с‰Є‰Ђ Уй›‹
+MoveBackward_description: .Ха‚ЬЂ Хз•€ЂА чЃґ‰ѓ Ц„ ц™†ѓ
+MoveLeft_name: АЙаљѓ Уй›‹
+MoveLeft_description: .а‡Ѓ†ѓ Уй›€ЂА чЃґ‰ѓ Ц„ ц™†ѓ
+MoveRight_name: а‡Ѓ†ѓ Уй›‹
+MoveRight_description: .АЙаљѓ Уй›€ЂА чЃґ‰ѓ Ц„ ц™†ѓ
+Use_name: ХАзЄ€–А
+Use_description: .эЃЂа›ЂА эЃЋёшЂА бљћ ЭиѓшЋ‹ Юа•Ђў Ш„ ЕяљЊ Хш¤ќЂА
+Run_name: оњЙ
+Run_description: .а†іАЗ оњйЂА ЗАзЌў бљћ щ«†ЂА/оњй‰Ђ ЯшЁ‚ јґёА
+AlwaysRun_name: а†іАЗ оњйЂА
+AlwaysRun_description: .а†іАЗ оњйЂА ЗАзЌў фѓз‘‹
+Jump_name: кЎџ
+Jump_description: .ОЙ¦А ы‰Ќ в‡њ ы€‚ кЎ•ЂА
+AutoMove_name: щіа•‰‹ оњЙ
+AutoMove_description: .Ха‚ЬЂ Эй†€љ†ЂА эњй›ЂА фѓз‘‹
+Sneak_name: сЄ‹
+Sneak_description: .яЁЋ‚ щЎЄ€ЂА фѓз‘‹ ЗАзЌў Цањ АИў щЎЄ€‰Ђ ЯшЁ‚ јґёА
+ToggleSneak_name: щЎЄ€ЂА фѓз‘‹
+ToggleSneak_description: .яЋЎ‚ щЎЄ€ЂА фѓз‘‹ ЗАзЌў Цањ АИў щЎЄ€ЂА фѓз‘‹
+ToggleWeapon_name: ЕяљЂА кЃќ¤‹
+ToggleWeapon_description: .аќ‡‚ ДШйЄЂА Ш„ ЕяљЂА эЃЋёШ щЏ ФшҐзЂА
+ToggleSpell_name: й›љЂА кЃќ¤‹
+ToggleSpell_description: .аќ‡‚ ДШйЄЂА Ш„ й›љЂА эЃЋёШ щЏ ФшҐзЂА
+Inventory_name: Па€†ЂА
+Inventory_description: .Па€†ЂА е€Џ
+Journal_name: ВаЃ‚шЃЂА
+Journal_description: .ВаЃ‚шЃЂА е€Џ
+QuickKeysMenu_name: эЋѓйљЂА э†іа•ЂА
+QuickKeysMenu_description: .эЋѓйљЂА еЃ‹аЎ†ЂА э†іаџ е€Џ
+SmoothMoveForward_name: Ха‚ЬЂ л‰– Хз•‹
+SmoothMoveForward_description: .оњйЂАШ щ«†ЂА цЃЊ л‰– Фа•€ЉЯ эЂзЋ‚ Ха‚ЬЂ эњйћ
+SmoothMoveBackward_name: с‰Є‰Ђ л‰– Уй›‹
+SmoothMoveBackward_description: .оњйЂАШ щ«†ЂА цЃЊ л‰– Фа•€ЉЯ эЂзЋ‚ с‰Є‰Ђ эњйћ
+SmoothMoveLeft_name: АЙаљѓ л‰– Уй›‹
+SmoothMoveLeft_description: .оњйЂАШ щ«†ЂА цЃЊ л‰– Фа•€ЉЯ эЂзЋ‚ ЙаљЃ‰Ђ эњйћ
+SmoothMoveRight_name: а‡Ѓ†ѓ л‰– Уй›‹
+SmoothMoveRight_description: .оњйЂАШ щ«†ЂА цЃЊ л‰– Фа•€ЉЯ эЂзЋ‚ цЃ†Ѓ‰Ђ эњйћ
+Activate_name: фЃЋЎ‹
+Activate_description: зЋЊ а»Ѓ§ фЋЎѓ Я јЊйЂА ьinput.ACTIONS.Activate Ф фѓзЊ
+Console_name: й‚АШ¦А ЭзћШ
+Console_description: зЋЊ а»Ѓ§ фЋЎѓ Я јЊйЂА ьinput.ACTIONS.Console Ф фѓзЊ
+CycleSpellLeft_name: э•ЊаљЂА ЭиѓшЋ€ЂА
+CycleSpellLeft_description: зЋЊ а»Ѓ§ фЋЎѓ Я јЊйЂА ьinput.ACTIONS.CycleSpellLeft Ф фѓзЊ
+CycleSpellRight_name: эЃЂа€ЂА ЭиѓшЋ€ЂА
+CycleSpellRight_description: зЋЊ а»Ѓ§ фЋЎѓ Я јЊйЂА ьinput.ACTIONS.CycleSpellRight Ф фѓзЊ
+CycleWeaponLeft_name: тЊаљЂА ЕяљЂА
+CycleWeaponLeft_description: зЋЊ а»Ѓ§ фЋЎѓ Я јЊйЂА ьinput.ACTIONS.CycleWeaponLeft Ф фѓзЊ
+CycleWeaponRight_name: щЂа€ЂА ЕяљЂА
+CycleWeaponRight_description: зЋЊ а»Ѓ§ фЋЎѓ Я јЊйЂА ьinput.ACTIONS.CycleWeaponRight Ф фѓзЊ
+GameMenu_name: э‘Ћ‰ЂА э†іаџ
+GameMenu_description: зЋЊ а»Ѓ§ фЋЎѓ Я јЊйЂА ьinput.ACTIONS.GameMenu Ф фѓзЊ
+QuickLoad_name: пѓй– фЃ†›‹
+QuickLoad_description: зЋЊ а»Ѓ§ фЋЎѓ Я јЊйЂА ьinput.ACTIONS.QuickLoad Ф фѓзЊ
+QuickSave_name: пѓй– ЪЎћ
+QuickSave_description: зЋЊ а»Ѓ§ фЋЎѓ Я јЊйЂА ьinput.ACTIONS.QuickSave Ф фѓзЊ
+Screenshot_name: э§а§ эЁ•Ђ
+Screenshot_description: зЋЊ а»Ѓ§ фЋЎѓ Я јЊйЂА ьinput.ACTIONS.Screenshot Ф фѓзЊ
+ToggleDebug_name: еЃ›©€ЂА фѓз‘‹
+ToggleDebug_description: зЋЊ а»Ѓ§ фЋЎѓ Я јЊйЂА ьinput.ACTIONS.ToggleDebug Ф фѓзЊ
+ToggleHUD_name: эќЈАшЂА фѓз‘‹
+ToggleHUD_description: зЋЊ а»Ѓ§ фЋЎѓ Я јЊйЂА ьinput.ACTIONS.ToggleHUD Ф фѓзЊ
+TogglePostProcessorHUD_name: э•ћяЂА э¤ЂаЋ†ЂА эќЈАШ фѓз‘‹
+TogglePostProcessorHUD_description: зЋЊ а»Ѓ§ фЋЎѓ Я јЊйЂА ьinput.ACTIONS.TogglePostProcessorHUD Ф фѓзЊ
+QuickKey1_name: 1 пѓй– Еа€Ў‚
+QuickKey1_description: зЋЊ а»Ѓ§ фЋЎѓ Я јЊйЂА ьinput.ACTIONS.QuickKey1 Ф фѓзЊ
+QuickKey2_name: 2 пѓй– Еа€Ў‚
+QuickKey2_description: зЋЊ а»Ѓ§ фЋЎѓ Я јЊйЂА ьinput.ACTIONS.QuickKey2 Ф фѓзЊ
+QuickKey3_name: 3 пѓй– Еа€Ў‚
+QuickKey3_description: зЋЊ а»Ѓ§ фЋЎѓ Я јЊйЂА ьinput.ACTIONS.QuickKey3 Ф фѓзЊ
+QuickKey4_name: 4 пѓй– Еа€Ў‚
+QuickKey4_description: зЋЊ а»Ѓ§ фЋЎѓ Я јЊйЂА ьinput.ACTIONS.QuickKey4 Ф фѓзЊ
+QuickKey5_name: 5 пѓй– Еа€Ў‚
+QuickKey5_description: зЋЊ а»Ѓ§ фЋЎѓ Я јЊйЂА ьinput.ACTIONS.QuickKey5 Ф фѓзЊ
+QuickKey6_name: 6 пѓй– Еа€Ў‚
+QuickKey6_description: зЋЊ а»Ѓ§ фЋЎѓ Я јЊйЂА ьinput.ACTIONS.QuickKey6 Ф фѓзЊ
+QuickKey7_name: 7 пѓй– Еа€Ў‚
+QuickKey7_description: зЋЊ а»Ѓ§ фЋЎѓ Я јЊйЂА ьinput.ACTIONS.QuickKey7 Ф фѓзЊ
+QuickKey8_name: 8 пѓй– Еа€Ў‚
+QuickKey8_description: зЋЊ а»Ѓ§ фЋЎѓ Я јЊйЂА ьinput.ACTIONS.QuickKey8 Ф фѓзЊ
+QuickKey9_name: 9 пѓй– Еа€Ў‚
+QuickKey9_description: зЋЊ а»Ѓ§ фЋЎѓ Я јЊйЂА ьinput.ACTIONS.QuickKey9 Ф фѓзЊ

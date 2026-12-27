@@ -1,0 +1,246 @@
+ConsoleWindow: й‚АШ¦А ЭзћШ
+DebugWindow: еЃ›©€ЂА
+LogViewer: ф¤љЂА ОЙаЌ
+LuaProfiler: Lua ЮАЗ„ ф‰›‚
+PhysicsProfiler: ЮаѓкЃЎЂА ЮАЗ„ ф‰›‚
+AskLoadLastSave: юч‰Ѓ†›‹ зѓй‹ фђ .''{save}'' шђ ЪЎћ Гзћ„
+BuildingNavigationMesh: эћя†ЂА э™‘§ Юа‡Њ
+InitializingData: '...ВаЉаЃ‘ЂА э»Ѓќ‹'
+LoadingExterior: э•Ё‡†ЂА фЃ†›‹
+LoadingFailed: эѕшЎ›†ЂА э‘Ћ‰ЂА фЃ†›‹ ф«Џ
+LoadingInterior: э•Ё‡†ЂА фЃ†›‹
+LoadingInProgress: эѕшЎ›†ЂА э‘Ћ‰ЂА фЃ†›‹
+LoadingRequiresNewVersionError: '.ХшЌз‚ йЃЇ шќЏ уЂиЂШ OpenMW ц‚ Гзћ„ ЙАзІїЊ Аиђ ЪЎ›ЂА с‰‚ ъ«Љ„
+
+  .с‰†ЂА Аиђ фЃ†›€Ђ OpenMW ц‚ ЙАзІў Гзћ„ ыЂў эЃџй€ЂА ыЈйѓ'
+LoadingRequiresOldVersionError: '.э‚шЌз‚ зЋ‹ хЂ эґЃ©Њ OpenMW ц‚ Хзџ„ ЙАзІїЊ Аиђ ЪЎ›ЂА с‰‚ ъ«Љ„
+
+  .ч€Ѓџй€Ђ {version} ХАзЄ€–аЊ ч¶ЎћАШ с‰†ЂА Аиђ ф†ћ'
+NewGameConfirmation: юэЃЂа›ЂА э‘Ћ‰ЂА ЭЙаљҐШ ЭзѓзЈ э‘ЋЂ ЮзЊ зѓй‹ фђ
+QuitGameConfirmation: юэ‘Ћ‰ЂА ц‚ ДШйЄЂА зѓй‹ фђ
+SaveGameDenied: .Ц№А э‘Ћ‰ЂА ЪЎћ ц™†ѓ Я
+SavingInProgress: '...ЪЎ›ЂА ЙаЈ'
+ScreenshotFailed: э§а«ЂА эЁ•Ђ ЪЎћ ф«Џ
+ScreenshotMade: '{file} ЪЎћ х‹'
+DeleteGame: э‘Ћ‰ЂА Сић
+DeleteGameConfirmation: юэѕшЎ›†ЂА э‘Ћ‰ЂА Чиђ Сић ц‚ зњ¬€‚ вЉ„ фђ
+EmptySaveNameError: '!х–А ЦШзЊ э‘Ћ‰ЂА ЪЎћ ц™†ѓ Я'
+Health: э›©ЂА
+Level: Ыш€љ†ЂА
+LoadGameConfirmation: юэЃЂа›ЂА э‘Ћ‰ЂА ЭЙаљҐШ эѕшЎ›‚ э‘ЋЂ фЃ†›‹ зѓй‹ фђ
+MissingContentFilesConfirmation: '.эѕшЎ›†ЂА э‘Ћ‰ЂА Чиђ щЏ э‚зЄ€љ†ЂА ВаЎ‰†ЂА тЊаЁ‹ Я аЃЂаћ ЭЙа€Є†ЂА Ыш€›†ЂА ВаЎ‰‚
+
+  .бЋ‰ЂА Ш„ фЃ†›€ЂА Юа‡µ„ ЮаЁҐ„ Гз›‹ зџ
+
+  юэЋЊа€†ЂА зѓй‹ фђ'
+MissingContentFilesList: "{files, plural,\n  one{\\n\\n :Зш•Ў‚ с‰‚ ы‰Ќ й±Ќ}\n  few{\\n\\n:ЭЗш•Ў‚ ВаЎ‰‚ {files} ы‰Ќ й±Ќ\\n}\n  other{\\n\\n:АЗш•Ў‚ аЎ‰‚ {files} ы‰Ќ й±Ќ\\n}\n}"
+MissingContentFilesListCopy: "{files, plural,\n  one{\\n\\n.э¶Џа›ЂА щЏ ч†–А пёшЂ жљЉ јґёА}\n  few{\\n\\n.э¶Џа›ЂА щЏ аќіа†–„ пёшЂ жљЉ јґёА}\n  other{\\n\\n.э¶Џа›ЂА щЏ аќіа†–„ пёшЂ жљЉ јґёА}\n}"
+OverwriteGameConfirmation: юэѕшЎ›†ЂА э‘Ћ‰ЂА Чиђ ТшЏ эЊа€™ЂА ц‚ зњ¬€‚ вЉ„ фђ
+SelectCharacter: '...эЃ©Є«ЂА й€ҐА'
+TimePlayed: бЋ‰ЂА Эз‚
+ActorsProcessingRange: ВаЃ©Є«ЂА э¤ЂаЋ‚ ТаЁЉ
+ActorsProcessingRangeValue: '({value, number, :: group-off}) ВаЃ©Є«ЂА э¤ЂаЋ‚ ТаЁЉ'
+Anisotropy: НАшЄЂА цѓа‘€‚ еЃ§й€ЂА
+AnisotropyValue: ({value}) НАшЄЂА цѓа‘€‚ еЃ§й€ЂА
+Audio: Вш©ЂА
+AudioEffects: ВАйµЅ†ЂА
+AudioFootsteps: ХАзџ¦А пџШ
+AudioMaster: щљЃійЂА
+AudioMusic: ы•Ѓ–ш†ЂА
+AudioVoice: ВАшІ¦А
+AutoSaveOnResting: эћАй€–ЯА з‡Ќ щіа•‰‹ ЪЎћ
+BestAttack: а†іАЗ Хш¤ђ ф®Џ„ ХАзЄ€–А
+CameraSensitivity: АйЃ‚а™ЂА эЃ–аљћ
+CameraZoomIn: АйЃ‚а™ЂА бѓй•‹
+CameraZoomOut: АйЃ‚а™ЂА ЗаЋЊў
+ChangeRequiresRestart: .ЩйљЃЂ фЃґ«€ЂА ЭЗаЌў йЃЃґ€ЂА Аиђ б‰Ё€ѓ
+ClampLighting: ЭЮаё·А зЃЃ•‹
+ClampLightingTooltip: '.з‡ѓШШЙш‚ ОйЌ э•ѓй° Эања›†Ђ (1, 1, 1) з‡Ќ ЭЮаё·А ПшЁ– з›ѓ
+
+  .э€ђаЊ ЭЮаё·А фЋ¤ѓ зџ ч‡™Ђ эЏй›‡†ЂА Ш„ ПшЁљЂА э°йЎ†ЂА ЦАшЂ¦А п‡†ѓ'
+ClassicFalloff: щ™Ѓ–я™ЂА щ§я€ЂА
+ClassicFalloffTooltip: 'фЁЋ‚ :щёАй€ЏЯА
+
+  .й™‘†ЂА щ§я€ЂА ыЂў й•€Ў‹ щ€ЂА щЁ•‡ЂА Юш®ЂА з‚аЄ€Ђ эѓзЃ‰•€ЂА эЂЗаЋ†ЂА ХАзЄ€–А
+
+
+  .а‚а†‹ йЎ©ЂА ыЂў ф©ѓ Я Юш®ЂА йЃµ¬‹ Ц„ эѓзЃ‰•€ЂА эЂЗаЋ†ЂА БшЃЌ ц‚
+
+  .ч‰њ зќ«†ЂА щЏ йµЅ‹ Я ЮАшё¦А Ц¦ ЭЮаё·А щЏ фІАшЏ б‘љѓ зџ ч‡™Ђ ьаЃіаѓкЃЏ тЃџЗ Аиђ
+
+  .зќ«†ЂА Ха€Ќў Баљћ ы‰Ќ фІАшЎЂА Чиђ сЃЎЄ‹ ы‰Ќ й™‘†ЂА щ§я€ЂА зЌаљѓ
+
+
+  .ПшЁљЂА ТШйЏ у‘¤Ћ‹ хЂ АИў Аиђ фЃЋЎ‹ щЏ бЇй‹ зџ АиЂ ьэѓзЃ‰•€ЂА эЂЗаЋ†ЂА з‡ѓШШЙш‚ ХзЄ€љ‹
+
+  .эЃ‰ҐАзЂА цња‚¦А ПшЁљЂ ыЉЗ¦А з›ЂА йЃЃґ‹ уЂИ ц‚ ЯзЊ БйЈ Ш„'
+ConfirmResetBindings: ющёАй€ЏЯА ыЂў х™›€ЂА йІа‡Ќ пЃ†Ј ЭЗаЌў
+ConfirmResolution: юэЋЊа€†ЂА зѓй‹ фђ .АЙшЏ Эзѓз¤ЂА эџзЂА т‘Ё€–
+Controller: х™›€ЂА ЭзћШ
+Controls: х™›€ЂА
+Crosshair: бѓш©€ЂА й§Ѕ‚
+DelayLow: пѓй–
+DelayHigh: ЮщЁЊ
+DetailLevel: фЃІаЎ€ЂА Ыш€љ‚
+Difficulty: эЊшЋ©ЂА
+DifficultyValue: ({value}) эЊшЋ©ЂА
+DifficultyEasy: фќ–
+DifficultyHard: бЋІ
+DistanceHigh: зЃЋЊ
+DistanceLow: бѓйџ
+EnableController: х™›€ЂА ЭзћШ фЃЋЎ‹
+FieldOfView: эѓЅйЂА Фа¤‚
+FieldOfViewValue: ({value, number, ::.00}) эѓЅйЂА Фа¤‚
+FieldOfViewHigh: п–АШ
+FieldOfViewLow: тЃё
+ForcePerPixelLighting: фљ™Њ ф™Ђ ЭЮаёў
+ForcePerPixelLightingTooltip: '.ј•Џ эѓЗш†ЋЂА јіАйЄЂАШ Юш€‡ЂА јіАйҐ ВАИ ХаљЈ¦А фљ™Њ ф™Ђ ЭЮаё·А ХзЄ€љ‹ ьаЃёАй€ЏА .фљ™Њ ф™Ђ ЭЮаё·А ХАзЄ€–А ОйЏ
+
+
+  .в††І а†њ йќ¶€Ђ ЛШЅйЂА ЭЮаёў ы‰Ќ з†€Ћ‹ з‡ѓШШЙш‚ щЏ ЮАшё¦А оЋЊ Ц¦ ьщ‰І¦А Уй›†ЂА цЌ эЃій‚ ТШйЏ ыЂў фљ™Њ ф™Ђ ЭЮаё·А фЃЋЎ‹ ЩЗЅѓ
+
+
+  .ЗАзЌ·А Аиђ фђа¤€‹ Ва†Ѓљ¤ЂА ВАйЃµ¬‹Ш щ‹а‘‡ЂА ЮаЁґЂА Вя‰¶‚ Ц„ ЪћЯ'
+FrameRateHint: 'ОйЋЂ F3 јґёА :еЃ†‰‹
+
+  .щЂа›ЂА ВАЙа°·А ФзЋ‚'
+GammaCorrection: а‚аЇ еЃ›©‹
+GammaCorrectionValue: ({value, number, ::.00}) а‚аЇ еЃ›©‹
+GammaDark: цњАЗ
+GammaLight: е‹аЏ
+GmstOverridesL10n: ESM ВаЎ‰‚ Нш©‡Ђ эѓшЂШ¦А
+InvertXAxis: X Йш›†ЂА л™Ќ
+InvertYAxis: Y Йш›†ЂА л™Ќ
+Language: эґ‰ЂА
+LanguageNote: .ESM ВаЎ‰‚ Нш©Љ щЏ йµЅ‹ Я ВАЗАзЌ·А Чиђ :э¶ћя‚
+LightingMethod: ЭЮаё·А э•ѓй°
+LightingMethodShaders: Вя‰¶†ЂА
+LightingMethodShadersCompatibility: (тЏАш‹) Вя‰¶†ЂА
+LightingResetToDefaults: .фЃґ«€ЂА ЭЗаЌў б‰Ё€ѓ ЭЮаё·А э•ѓй° йЃЃґ‹ юэЋЊа€†ЂА зѓй‹ фђ ьэЃёАй€ЏЯА хЃ•ЂА ЗаЋ€–
+Lights: ЮАшё¦А
+LightsBoundingSphereMultiplier: эЁЃ›†ЂА Эй™ЂА сЌа®‚
+LightsBoundingSphereMultiplierValue: ({value, number, ::.00}) эЁЃ›†ЂА Эй™ЂА сЌа®‚
+LightsBoundingSphereMultiplierTooltip: '1.65 :щёАй€ЏЯА
+
+  .ЮАшё¦аЊ эЁЃ›†ЂА Эй™ЂА сЌа®‚
+
+  .ЮАшё¦А ЗзЋЂ ы©џ¦А з›ЂА ЭЗаѓК б‰Ё€‹ аќ‡™Ђ хЋЉ„ аЃ§я‹ еЃ€‹ ы‰Ќ¦А хЃ•ЂА
+
+
+  .аќ‹з§ Ш„ ЮАшё¦А ЭЙаЉў щЏ йµЅѓ Я'
+LightsFadeStartMultiplier: щ§я€ЂА ЮзЊ сЌа®‚
+LightsFadeStartMultiplierValue: ({value, number, ::.00}) щ§я€ЂА ЮзЊ сЌа®‚
+LightsFadeStartMultiplierTooltip: '0.85 :щёАй€ЏЯА
+
+  .щ§я€ЂаЊ ЮАшё¦А ађз‡Ќ „з‘‹ Ыш©•ЂА эЏаљ†ЂА ц‚ э‘љЉ
+
+
+  .Пй–„ ВЯа•€ЉЯ эЃЂаЌ э†Ѓџ Ш„ ¬ЁЊ„ ВЯа•€ЉЯ э®ЎЄ‡‚ э†Ѓџ ы‰Ќ чЁ‘ёА'
+LightsLightingMethodTooltip: ".Юш®ЂА ЙЗа©†Ђ эЃ‰ҐАзЂА э¤ЂаЋ†ЂА ј‘ё\n\n.8 ц‚ бѓйџ ЮАшё„ зћШ хѓз•ЂА За€ЋЂА п‚ ч‚АзЄ€–аЊ ыІшѓ \"(тЏАш‹) Вя‰¶†ЂА\" \n\n.гѓз›ЂА За€ЋЂА щЏ ЮАЗ¦А ы‰Ќ ХШзЋ‚ Ш„ фЃ»ё йµ„ п‚ ЮАшё¦А ЗзЋЂ ы‰Ќ„ ы©џ„ з›Њ е†љѓ а±ѓзћ а¤ќЉ ХзЄ€љѓ ч‡™Ђ ь\"(тЏАш‹) Вя‰¶†ЂА\" аѓАк‚ фњ ф†›ѓ \"Вя‰¶†ЂА\" "
+LightsMaximumDistance: Юш®‰Ђ эЏаљ‚ ы©џ„
+LightsMaximumDistanceValue: '({value, number, :: group-off}) Юш®‰Ђ эЏаљ‚ ы©џ„'
+LightsMaximumDistanceTooltip: '8192 :щёАй€ЏЯА
+
+  .(ВАзћшЂаЊ э–а•‚) ЮАшё¦А ађз‡Ќ йќ¶‹ эЏаљ‚ ы©џ„
+
+
+  .ЭЗШз›‚ йЃЇ эЏаљ‚ ХАзЄ€–Я 0 ы‰Ќ чЁ‘ёА'
+LightsMinimumInteriorBrightness: щ‰ҐАЗ ПшЁ– ыЉЗ„
+LightsMinimumInteriorBrightnessValue: ({value, number, ::.00}) щ‰ҐАЗ ПшЁ– ыЉЗ„
+LightsMinimumInteriorBrightnessTooltip: '0.08 :щёАй€ЏЯА
+
+  .эЃ‰ҐАзЂА цња‚¦А щЏ јЃ›†ЂА ПшЁљ‰Ђ ыЉЗ¦А з›ЂА
+
+
+  .АзЈ э†‰¶‚ эЃ‰ҐАзЂА цња‚¦А Ц„ ВйЋ§ АИў э†Ѓ•ЂА Чиђ ЗК
+
+
+  .щ™Ѓ–я™ЂА щ§я€ЂА ХАзЄ€–А з‡Ќ йЃµ¬‹ Щ„ АиќЂ лЃЂ'
+MatchSunlightToSun: л†«‰Ђ л†«ЂА Юшё э•ЊаЁ‚
+MatchSunlightToSunTooltip: '.э®‚аЇ Ба‘–¦ аќішё Ча¤‹А йђа¶ЂА л†«ЂА пёш‚ тЊаЁѓ Я ьз‡ѓШШЙш‚ щЏ
+
+  .тЏАш€ЂА фЈ„ ц‚ щЋџАшЂА йЃЇ Уш‰љЂА Аиђ ы‰Ќ ЪЏа›Љ
+
+
+  .л†«ЂА пёш†Ђ а•ЊаЁ‚ л†«ЂА Юшё Йз©‚ пёш‚ ЙаЃЄЂА Аиђ фЋ¤ѓ'
+MaxLights: ЮАшёЬЂ ЗзЌ ы©џ„
+MaxLightsValue: '({value, number, :: group-off}) ЮАшёЬЂ ЗзЌ ы©џ„'
+MaxLightsTooltip: '8 :щёАй€ЏЯА
+
+  .хљЈ ф™Ђ ЮАшёЬЂ ЗзЌ ы©џ„
+
+
+  .з‡ѓШШЙш‚ щЏ а†њ Э¬¤Џ ађЮаЎ€ҐАШ ЮАшё¦А Йшќѕ б‘љЃ– щёАй€ЏЯА ц‚ бѓй•ЂА оЎЄ‡†ЂА ЗзЋЂА'
+MenuHelpDelay: э†іа•ЂА Ва›Ѓ†‰‹ йЃҐ¬‹
+MenuTransparency: э†іа•ЂА эЃЏаЎ§
+MouseAndKeyboard: еЃ‹аЎ†ЂА эћшЂ/ЭЙ¬ЎЂА
+PostProcessing: э•ћяЂА э¤ЂаЋ†ЂА
+PostProcessingIsNotEnabled: э‰ЋЎ‚ йЃЇ э•ћяЂА э¤ЂаЋ†ЂА
+PostProcessingTooltip: .ФаҐЗ·А јЊАШЙ пЈАЙ ьэ•ћяЂА э¤ЂаЋ†ЂА эќЈАШ й‘Ќ ј‘®‹
+Preferences: ВяЃ®Ў€ЂА
+PrimaryLanguage: эЃ–а–¦А эґ‰ЂА
+PrimaryLanguageTooltip: .аЃ‰ЋЂА эѓшЂШ¦А аќЂ эґ‰ЂА ЧиќЂ э†Јй€ЂА ВаЎ‰‚
+QualityHigh: эЃЂаЌ
+QualityLow: э®ЎЄ‡‚
+QualityMedium: эЁ–ш€‚
+RainRippleDetail: йЁ†ЂА ВаЈш†‹ фЃІаЎ‹
+RainRippleDetailDense: эЎЃ±њ
+RainRippleDetailSimple: эЁЃљЊ
+RainRippleDetailSparse: эџйЎ€‚
+RebindAction: .х™›€ЂА Аиђ јЊЙ ЭЗаЌ· АЙК Ш„ аћа€Ў‚ јґёА
+ReflectionShaderDetail: Ла™ЋЉЯА ф‰¶‚ фЃІаЎ‹
+ReflectionShaderDetailActors: ВаЃ©Є«ЂА
+ReflectionShaderDetailGroundcover: щ‹а‘‡ЂА ЮаЁґЂА
+ReflectionShaderDetailObjects: ХаљЈ¦А
+ReflectionShaderDetailSky: Юа†љЂА
+ReflectionShaderDetailTerrain: лѓЙа®€ЂА
+ReflectionShaderDetailWorld: хЂаЋЂА
+Refraction: Йаљ™ЉЯА
+ResetControls: х™›€ЂА ј‘ё ЭЗаЌў
+Screenshot: э§а§ эЁ•Ђ
+Scripts: Ва€Њй™љЂА
+ScriptsDisabled: .Ва€Њй™љЂА ВАЗАзЌў ыЂў ФшІш‰Ђ э‘ЋЂ ф†ћ
+SecondaryLanguage: эѓшЉа±ЂА эґ‰ЂА
+SecondaryLanguageTooltip: .э‚КяЂА йЁ–¦А ыЂў эЃ–а–¦А эґ‰ЂА ВаЎ‰‚ Вй•€ЏА АИў эґ‰ЂА ЧиќЂ э†Јй€ЂА ВаЎ‰‚ ХзЄ€љ‹ зџ
+SensitivityHigh: эЃЂаЌ
+SensitivityLow: э®ЎЄ‡‚
+SettingsWindow: ВАЙаЃЄЂА
+Subtitles: эЃ©‡ЂА э†Јй€ЂА
+SunlightScattering: л†«ЂА Юшё в€«‹
+TestingExteriorCells: эЃЈЙаЄЂА аѓяЄЂА Йа‘€ҐА
+TestingInteriorCells: эЃ‰ҐАзЂА аѓяЄЂА Йа‘€ҐА
+TextureFiltering: Ва‚аЄЂА еЃ§й‹
+TextureFilteringBilinear: эЃЁЄЂА щіа‡µ
+TextureFilteringNearest: Бйџ¦А
+TextureFilteringDisabled: яЊ
+TextureFilteringOther: ЫйҐ„
+TextureFilteringTrilinear: эЃЁЄЂА щµяµ
+ToggleHUD: эќЈАшЂА фѓз‘‹
+TogglePostProcessorHUD: э•ћяЂА э¤ЂаЋ†ЂА эќЈАШ фѓз‘‹
+TransparencyFull: э‰‚ањ
+TransparencyNone: яЊ
+Video: шѓзЃЎЂА
+ViewDistance: эѓЅйЂА эЏаљ‚
+ViewDistanceValue: ({value, number, ::.00}) эѓЅйЂА эЏаљ‚
+ViewDistanceValueCells: (x{cells, number, ::.00}) эѓЅйЂА эЏаљ‚
+VSync: эѓЗш†ЋЂА э‡‚Ак†ЂА
+VSyncAdaptive: эЃЎЃ™‹
+Water: Юа†ЂА
+WaterShader: Юа†ЂА ф‰¶‚
+WaterShaderTextureQuality: Ва‚аЄЂА ЭЗшЈ
+WindowBorder: ЭиЏа‡ЂА Йа°ў
+WindowMode: ЭиЏа‡ЂА пёШ
+WindowModeFullscreen: э§а«ЂА Юф‚
+WindowModeHint: 'ЭиЏа‡Њ э§а«ЂА Юф‚ пёШ :еЃ†‰‹
+
+  .э§а«‰Ђ эЃ‰І¦А эџзЂА а†іАЗ ХзЄ€љѓ'
+WindowModeWindowed: ЭиЏаЉ
+WindowModeWindowedFullscreen: ЭиЏа‡Њ э§а«ЂА Юф‚
+WobblyShores: эЈш†€‚ ъ°Аш§
+EnchantType: Юа•Ђ·А ПшЉ
+InventorySelect: пёШ
+JournalQuests: Хаќ†ЂА
+JournalShowAll: ф™ЂА ОйЌ
+LoadingSelectCharacter: эЃ©Є«ЂА йЃЃґ‹
+RechargeSelect: ц›§ ЭЗаЌў
+RepairTool: ЭАЗ¦А

@@ -13,6 +13,8 @@
 ## التحميل
 **[اضغط هنا وحمّل التعريب v3.6](https://github.com/zxsolid1115/Morrowind-Arabic/raw/main/Morrowind-Arabic-OpenMW-v3.6.zip)**
 
+على الإكس بوكس؟ [الملف والتعليمات هنا](#التركيب-على-الإكس-بوكس-وضع-المطور).
+
 **الجديد في 3.6:** سطور الحوار العربية تبقى مرتبة لو كبّرت الواجهة، ولوحة L تتبع كل رد في الحوار. إذا مركّب نسخة قديمة باللانشر، حمّل الجديدة وشغّل لانشرها واضغط «تثبيت / إصلاح التعريب».
 
 ## التنقل بين العربي والإنجليزي
@@ -116,6 +118,43 @@ dialogue x = 0.065
 
 8. شغّل اللعبة وابدأ لعبة جديدة. إذا كبّرت الواجهة كثير وانقسمت سطور الحوار، وسّع نافذة الحوار بالماوس.
 
+## التركيب على الإكس بوكس (وضع المطور)
+
+**[اضغط هنا وحمّل ملف الإكس بوكس v3.6](https://github.com/zxsolid1115/Morrowind-Arabic/raw/main/Morrowind-Arabic-Xbox-v3.6.zip)**
+
+> يحتاج **Xbox Series S أو Series X** على وضع المطور، ومعه [نسخة OpenMW حق الإكس بوكس](https://github.com/caorthann-celt/openmw-UWP). هذي الطريقة لسا ما انجربت على جهاز إكس بوكس فعلي، فإذا جربتها اكتب لنا في Issues وش صار معك.
+
+**قبل التعريب:** لازم تكون اللعبة شغالة عندك بالإنجليزي على الإكس بوكس، وملفاتها في الفلاش داخل `E:\OpenMW\data`. [هذا شرح تركيب اللعبة نفسها (بالإنجليزي)](https://wiki.sternserv.xyz/docs/ports/openmw-guide/).
+
+1. فك الملف المضغوط على الكمبيوتر.
+2. شبّك الفلاش بالكمبيوتر، وانسخ عليه مجلد `OpenMW` اللي داخل `1-USB`، ووافق على الدمج. لازم يصير عندك `E:\OpenMW\mods\Arabic\Morrowind_Arabic.esp`.
+3. رجّع الفلاش للإكس بوكس، وافتح **Xbox Device Portal** من متصفح الكمبيوتر، وادخل مجلد `LocalState` حق OpenMW.
+4. نزّل `openmw.cfg` و `settings.cfg` اللي هناك كنسخة احتياطية، وارفع مكانهم اللي داخل `2-LocalState`.
+5. افتح OpenMW، ومن تبويب **Modding** تأكد إن `Morrowind_Arabic.esp` و `Morrowind_Arabic_UI.esp` و `LangSwap.omwscripts` مفعّلة.
+6. شغّل اللعبة وابدأ لعبة جديدة.
+
+**أزرار اللغة بالذراع:** ضغطة العصا اليمنى تقلب الحوار بين العربي والإنجليزي، وضغطة العصا اليسرى تطلع لوحة الإنجليزي.
+
+**انتبه:**
+- لا تسوي استيراد جديد من **Setup wizard** بعد الرفع، لأنه ممكن يرجّع الخط الإنجليزي ويخرب العربي.
+- الإعدادات مضبوطة على دقة 1920x1080. لو اخترت 4K، خل **GUI scaling factor** على 3.
+- لو سطور الحوار انقسمت، صغّر **GUI scaling factor** شوي.
+
+**إذا عندك مودات ثانية على الإكس بوكس:** لا ترفع `openmw.cfg` الجاهز، لأنه يلغيها. عدّل ملفك أنت: غيّر سطر `encoding` وسطر `Fonts_Font_0` إلى هذي القيم، وأضف سطر `data` بعد آخر سطر `data`، وأسطر `content` في الأخير:
+
+<div dir="ltr">
+
+```
+encoding=win1251
+fallback=Fonts_Font_0,ArabicMW
+data="E:/OpenMW/mods/Arabic"
+content=Morrowind_Arabic.esp
+content=Morrowind_Arabic_UI.esp
+content=LangSwap.omwscripts
+```
+
+</div>
+
 ## ملاحظات
 - لا ترجّع اللغة في لانشر OpenMW إلى English، بتخرب الحروف العربية.
 - أزرار القائمة الرئيسية تبقى إنجليزي لأنها صور.
@@ -137,4 +176,4 @@ dialogue x = 0.065
 
 ---
 
-**Morrowind – Arabic translation for OpenMW (v3.6).** Unofficial fan translation of Morrowind, Tribunal and Bloodmoon. **Requires OpenMW 0.51** and the original English game (Steam or GOG). Press **U** in game to switch dialogue between Arabic and English, and **L** to show the original English of dialogue, items, books and the journal. You are welcome to share and modify it: just credit me and mention that your version is based on my translation. Selling it, or adding viruses or other harmful files to it, is not allowed. Made entirely with AI, through Claude. Claude reviewed and corrected the dialogue, translated the books, menus and names, and built the language switch mod, the Arabic font, the engine integration and the launcher.
+**Morrowind – Arabic translation for OpenMW (v3.6).** Unofficial fan translation of Morrowind, Tribunal and Bloodmoon. **Requires OpenMW 0.51** and the original English game (Steam or GOG). A separate, not yet hardware-tested package is included for the OpenMW port on Xbox Series S|X in Developer Mode. Press **U** in game to switch dialogue between Arabic and English, and **L** to show the original English of dialogue, items, books and the journal. You are welcome to share and modify it: just credit me and mention that your version is based on my translation. Selling it, or adding viruses or other harmful files to it, is not allowed. Made entirely with AI, through Claude. Claude reviewed and corrected the dialogue, translated the books, menus and names, and built the language switch mod, the Arabic font, the engine integration and the launcher.

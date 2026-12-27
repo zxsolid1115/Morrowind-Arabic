@@ -11,7 +11,10 @@
 > **مهم:** لازم يكون عندك **[OpenMW](https://openmw.org)** نسخة 0.51، وهو مجاني. التعريب ما يشتغل على اللعبة بدونه.
 
 ## التحميل
-**[اضغط هنا وحمّل التعريب v3.6](https://github.com/zxsolid1115/Morrowind-Arabic/raw/main/Morrowind-Arabic-OpenMW-v3.6.zip)**
+**[اضغط هنا وحمّل التعريب v3.6](https://github.com/zxsolid1115/Morrowind-Arabic/releases/download/v3.6/Morrowind-Arabic-OpenMW-v3.6.zip)**
+
+> [!IMPORTANT]
+> **التحميل فقط من الـ Releases.** لا تحمّل من زر **Code** الأخضر، ولا من ملفات **Source code**.
 
 على الإكس بوكس؟ [الملف والتعليمات هنا](#التركيب-على-الإكس-بوكس-وضع-المطور).
 
@@ -120,7 +123,7 @@ dialogue x = 0.065
 
 ## التركيب على الإكس بوكس (وضع المطور)
 
-**[اضغط هنا وحمّل ملف الإكس بوكس v3.6](https://github.com/zxsolid1115/Morrowind-Arabic/raw/main/Morrowind-Arabic-Xbox-v3.6.zip)**
+**[اضغط هنا وحمّل ملف الإكس بوكس v3.6](https://github.com/zxsolid1115/Morrowind-Arabic/releases/download/v3.6/Morrowind-Arabic-Xbox-v3.6.zip)**
 
 > يحتاج **Xbox Series S أو Series X** على وضع المطور، ومعه [نسخة OpenMW حق الإكس بوكس](https://github.com/caorthann-celt/openmw-UWP). هذي الطريقة لسا ما انجربت على جهاز إكس بوكس فعلي، فإذا جربتها اكتب لنا في Issues وش صار معك.
 
@@ -176,4 +179,4 @@ content=LangSwap.omwscripts
 
 ---
 
-**Morrowind – Arabic translation for OpenMW (v3.6).** Unofficial fan translation of Morrowind, Tribunal and Bloodmoon. **Requires OpenMW 0.51** and the original English game (Steam or GOG). A separate, not yet hardware-tested package is included for the OpenMW port on Xbox Series S|X in Developer Mode. Press **U** in game to switch dialogue between Arabic and English, and **L** to show the original English of dialogue, items, books and the journal. You are welcome to share and modify it: just credit me and mention that your version is based on my translation. Selling it, or adding viruses or other harmful files to it, is not allowed. Made entirely with AI, through Claude. Claude reviewed and corrected the dialogue, translated the books, menus and names, and built the language switch mod, the Arabic font, the engine integration and the launcher.
+**Morrowind – Arabic translation for OpenMW (v3.6).** Unofficial fan translation of Morrowind, Tribunal and Bloodmoon. **Requires OpenMW 0.51** and the original English game (Steam or GOG). **Download only from [Releases](https://github.com/zxsolid1115/Morrowind-Arabic/releases/latest)**, not from the green Code button. A separate, not yet hardware-tested package is included for the OpenMW port on Xbox Series S|X in Developer Mode. Press **U** in game to switch dialogue between Arabic and English, and **L** to show the original English of dialogue, items, books and the journal. You are welcome to share and modify it: just credit me and mention that your version is based on my translation. Selling it, or adding viruses or other harmful files to it, is not allowed. Made entirely with AI, through Claude. Claude reviewed and corrected the dialogue, translated the books, menus and names, and built the language switch mod, the Arabic font, the engine integration and the launcher.

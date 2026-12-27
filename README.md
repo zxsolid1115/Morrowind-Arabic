@@ -11,8 +11,6 @@
 > **مهم:** لازم يكون عندك **[OpenMW](https://openmw.org)** نسخة 0.51، وهو مجاني. التعريب ما يشتغل على اللعبة بدونه.
 
 ## التحميل
-**[اضغط هنا وحمّل التعريب v3.6](https://github.com/zxsolid1115/Morrowind-Arabic/releases/download/v3.6/Morrowind-Arabic-OpenMW-v3.6.zip)**
-
 > **تنبيه: التحميل فقط من الـ [Releases](https://github.com/zxsolid1115/Morrowind-Arabic/releases/latest).** لا تحمّل من زر **Code** الأخضر، ولا من ملفات **Source code**.
 
 **وين الـ Releases؟** على يمين الصفحة في الكمبيوتر، وبالجوال انزل تحت لين تلقاها:
@@ -126,7 +124,7 @@ dialogue x = 0.065
 
 ## التركيب على الإكس بوكس (وضع المطور)
 
-**[اضغط هنا وحمّل ملف الإكس بوكس v3.6](https://github.com/zxsolid1115/Morrowind-Arabic/releases/download/v3.6/Morrowind-Arabic-Xbox-v3.6.zip)**
+**حمّل ملف `Morrowind-Arabic-Xbox-v3.6.zip` من الـ [Releases](https://github.com/zxsolid1115/Morrowind-Arabic/releases/latest).**
 
 > يحتاج **Xbox Series S أو Series X** على وضع المطور، ومعه [نسخة OpenMW حق الإكس بوكس](https://github.com/caorthann-celt/openmw-UWP). هذي الطريقة لسا ما انجربت على جهاز إكس بوكس فعلي، فإذا جربتها اكتب لنا في Issues وش صار معك.
 
